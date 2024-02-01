@@ -13,7 +13,7 @@ ________________________________________
 
 המשחק מיועד למחשב רגיל ולטלפון נייד כאחד, עשו הכל בשביל לנצח!
 
-![_14984fe8-9240-4bf2-9ae1-92aa696b3767](https://github.com/VideoGameTeam3/The-Red-Bricks/assets/118683420/d53ccc1d-70d2-4f23-baee-718b9f751331)
+![_0ab8dde6-690c-4ffc-b38e-1cd3e6bc449a](https://github.com/VideoGameTeam3/Dungeons-and-Rats/assets/118683420/f2c5976e-76c1-4152-b5fb-ec106a27b817)
 
 ________________________________________
 ## **רכיבים רשמיים**
