@@ -13,7 +13,7 @@ ________________________________________
 
 המשחק מיועד למחשב רגיל ולטלפון נייד כאחד, עשו הכל בשביל לנצח!
 
-![_0ab8dde6-690c-4ffc-b38e-1cd3e6bc449a](https://github.com/VideoGameTeam3/Dungeons-and-Rats/assets/118683420/f2c5976e-76c1-4152-b5fb-ec106a27b817)
+![_76e1924e-3897-4a55-8fa9-9ec8d5ad76e9](https://github.com/VideoGameTeam3/Dungeons-and-Moles/assets/118683420/36e390c0-09a1-42bc-b852-fa4f516940ee)
 
 ________________________________________
 ## **רכיבים רשמיים**
